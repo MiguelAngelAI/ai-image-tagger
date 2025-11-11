@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+*.db
+data/samples/*
+.DS_Store
+*.ipynb_checkpoints
+predictions.db
+__pycache__/
+.venv/
+*.db
+*.pyc
+.env
+.DS_Store

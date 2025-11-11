@@ -1,0 +1,15 @@
+requests
+python-multipart
+fastapi
+uvicorn
+streamlit
+torch==2.3.0+cpu
+torchvision==0.18.0+cpu
+-f https://download.pytorch.org/whl/torch_stable.html
+pillow
+numpy
+git+https://github.com/openai/CLIP.git
+ftfy
+regex
+tqdm
+plotly

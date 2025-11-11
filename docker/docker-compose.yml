@@ -1,0 +1,22 @@
+version: "3.9"
+
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.api
+    container_name: ai-image-tagger-api
+    ports:
+      - "8000:8000"
+
+  app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.app
+    container_name: ai-image-tagger-app
+    environment:
+      - BACKEND_URL=http://api:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
